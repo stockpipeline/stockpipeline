@@ -1,6 +1,43 @@
 {
   "history": [
     {
+      "timestamp": "2026-12-06T08:55:02.242669+09:00",
+      "status": "success",
+      "summary": {
+        "stage": "prompt_generation",
+        "total_prompts": 10,
+        "from_user": 0,
+        "from_template": 10
+      },
+      "logs": [
+        {
+          "time": "08:53:51",
+          "level": "info",
+          "message": "오늘의 프롬프트 10개 생성 시작"
+        },
+        {
+          "time": "08:53:51",
+          "level": "info",
+          "message": "사용자 프롬프트 0개 선택됨"
+        },
+        {
+          "time": "08:53:51",
+          "level": "info",
+          "message": "템플릿 기반으로 10개 추가 생성"
+        },
+        {
+          "time": "08:53:51",
+          "level": "info",
+          "message": "Gemini 배치 보정 시작 (10개, 1회 호출)"
+        },
+        {
+          "time": "08:55:02",
+          "level": "info",
+          "message": "총 10개 프롬프트 준비 완료"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-05T09:43:45.869298+09:00",
       "status": "success",
       "summary": {
@@ -1145,47 +1182,10 @@
           "message": "freepik 정책 페이지 변경 감지!"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-09T06:52:17.512636+09:00",
-      "status": "success",
-      "summary": {
-        "stage": "prompt_generation",
-        "total_prompts": 10,
-        "from_user": 0,
-        "from_template": 10
-      },
-      "logs": [
-        {
-          "time": "06:49:26",
-          "level": "info",
-          "message": "오늘의 프롬프트 10개 생성 시작"
-        },
-        {
-          "time": "06:49:26",
-          "level": "info",
-          "message": "사용자 프롬프트 0개 선택됨"
-        },
-        {
-          "time": "06:49:26",
-          "level": "info",
-          "message": "템플릿 기반으로 10개 추가 생성"
-        },
-        {
-          "time": "06:49:26",
-          "level": "info",
-          "message": "Gemini 배치 보정 시작 (10개, 1회 호출)"
-        },
-        {
-          "time": "06:52:17",
-          "level": "info",
-          "message": "총 10개 프롬프트 준비 완료"
-        }
-      ]
     }
   ],
   "latest": {
-    "timestamp": "2026-12-05T09:43:45.869298+09:00",
+    "timestamp": "2026-12-06T08:55:02.242669+09:00",
     "status": "success",
     "summary": {
       "stage": "prompt_generation",
@@ -1195,27 +1195,27 @@
     },
     "logs": [
       {
-        "time": "09:43:17",
+        "time": "08:53:51",
         "level": "info",
         "message": "오늘의 프롬프트 10개 생성 시작"
       },
       {
-        "time": "09:43:17",
+        "time": "08:53:51",
         "level": "info",
         "message": "사용자 프롬프트 0개 선택됨"
       },
       {
-        "time": "09:43:17",
+        "time": "08:53:51",
         "level": "info",
         "message": "템플릿 기반으로 10개 추가 생성"
       },
       {
-        "time": "09:43:17",
+        "time": "08:53:51",
         "level": "info",
         "message": "Gemini 배치 보정 시작 (10개, 1회 호출)"
       },
       {
-        "time": "09:43:45",
+        "time": "08:55:02",
         "level": "info",
         "message": "총 10개 프롬프트 준비 완료"
       }
