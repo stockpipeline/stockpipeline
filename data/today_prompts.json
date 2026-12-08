@@ -2,70 +2,70 @@
   "prompts": [
     {
       "prompt_id": "auto_korean_food_001",
-      "text": "Single bowl only of sundubu-jjigae with soft tofu, egg yolk, clams in red broth, no other plates, 45-degree angle, soft studio lighting, sharp focus, isolated on pure white background",
+      "text": "A single bowl of soft tofu sundubu-jjigae with egg and seafood in spicy red broth, 45 degree angle view, soft diffused lighting, professional food photography, studio lighting, 85mm lens, moisture droplets, glossy surface, shallow depth of field, commercial grade, ultra sharp, isolated white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_002",
-      "text": "One bowl only, Korean soft tofu stew with egg, shrimp, clams in spicy broth, no other dishes, 45-degree angle, soft studio lighting, commercial photography, isolated on pure white background",
+      "text": "A single earthenware pot of clear soybean paste stew with tofu, zucchini and mushrooms, close-up macro shot, soft diffused lighting, subtle water droplets, professional food photography, studio lighting, 85mm lens, moisture droplets, glossy surface, shallow depth of field, commercial grade, ultra sharp, isolated white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_003",
-      "text": "Single plate only, Korean fried chicken glazed in sticky sweet soy sauce, no other dishes, 45-degree angle, soft studio lighting, commercial food photography, isolated on pure white background",
+      "text": "A single plate of chewy rice cakes in thick spicy red gochujang sauce with fish cake, overhead flat lay shot, warm studio lighting, glossy sauce reflection, professional food photography, studio lighting, 85mm lens, moisture droplets, glossy surface, shallow depth of field, commercial grade, ultra sharp, isolated white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_004",
-      "text": "Single Korean brass rice bowl with fitted lid only, no other items, 45-degree angle, soft studio lighting, sharp focus, commercial stock photography, isolated on pure white background",
+      "text": "A single ornate Korean folding fan with painted floral pattern on hanji paper, top-down view, gentle diffused light, high detail, soft natural lighting, commercial photography, sharp focus, isolated white background, cultural authenticity",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_005",
-      "text": "Single Korean ink brush and inkstone set on wooden stand, one item only, top-down view, soft studio lighting, commercial product photography, sharp focus, isolated on pure white background",
+      "text": "A single pair of Korean silver metal chopsticks and long-handled spoon, overhead flat lay shot, bright even studio lighting, elegant minimalist styling, high detail, soft natural lighting, commercial photography, sharp focus, isolated white background, cultural authenticity",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_illustration_006",
-      "text": "Vector illustration of single bowl of Korean bibimbap, one bowl only, centered top-down view, clean lines, flat colors, commercial design asset, isolated on pure white background",
+      "text": "A single Korean hanbok dress on a hanger, one item only, centered composition, flat design illustration style, bold simple color blocks, flat vector illustration, minimalist design, clean shapes, single subject only, no clutter, simple flat background, high resolution, print ready, commercial design asset, isolated on plain background",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_korean_illustration_007",
-      "text": "Vector illustration of a single Korean celadon ceramic vase, one item only, side view, clean line art, soft pastel green, minimalist design, isolated on pure white background",
+      "text": "A single bowl of Korean tteokbokki spicy rice cakes, one dish only, three-quarter view, modern flat icon style illustration, soft pastel color palette, flat vector illustration, minimalist design, clean shapes, single subject only, no clutter, simple flat background, high resolution, print ready, commercial design asset, isolated on plain background",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_008",
-      "text": "Seamless subtle polka dot pattern texture, soft pastel monochrome dots, flat top-down view, even soft lighting, high resolution, minimalist commercial design asset, pure white background",
+      "text": "simple geometric pattern, clean lines, flat design view, muted earthy color palette, delicate fine detail, high resolution texture, seamless design, professional design asset, sharp details, print ready, commercial use, pure white background",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_009",
-      "text": "Clean minimalist paper texture with subtle fiber detail, full frame flat top-down view, soft even studio lighting, high resolution commercial stock texture, pure white background",
+      "text": "simple geometric pattern, clean lines, flat design view, vibrant bold color palette, smooth clean finish, high resolution texture, seamless design, professional design asset, sharp details, print ready, commercial use, pure white background",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_fantasy_animal_010",
-      "text": "Single wise old owl wearing tiny round glasses, one subject only, full body view, soft studio lighting, sharp focus, highly detailed 3D digital art, isolated on pure white background",
+      "text": "cute baby fox sitting in autumn leaves, close-up character shot, soft magical glow lighting, digital art, highly detailed, cinematic lighting, concept art quality, 8k resolution, sharp focus, vivid colors, isolated white background",
       "tag": "fantasy",
       "source": "template",
       "platform_form": "jpg_or_png"
