@@ -2,70 +2,70 @@
   "prompts": [
     {
       "prompt_id": "auto_korean_food_001",
-      "text": "Single white plate of marinated beef bulgogi with sesame, one dish only, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background",
+      "text": "One bowl only, cold buckwheat noodles in chilled broth, cucumber, boiled egg, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_002",
-      "text": "Single bowl of soft tofu sundubu-jjigae with egg and seafood, one dish only, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background",
+      "text": "One bowl only, Korean soft tofu stew with egg and seafood in red broth, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_003",
-      "text": "Single plate of crispy kimchi pancake, one dish only, no other plates, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background",
+      "text": "Single plate only, sliced marinated beef bulgogi with sesame and green onions, top-down view, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_004",
-      "text": "Single Korean embroidered silk pouch, bojagi floral patchwork, one item only, 45-degree angle, soft studio lighting, commercial stock photography, sharp focus, isolated on pure white background",
+      "text": "One pouch only, Korean embroidered silk pouch with floral bojagi patchwork pattern, top-down view, soft studio lighting, commercial photography, sharp focus, isolated on pure white background",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_005",
-      "text": "Single set of Korean metal chopsticks and long spoon, one pair only, no other items, top-down view, soft studio lighting, commercial photography, sharp focus, isolated on pure white background",
+      "text": "Single wooden tea tray only, with ceramic teacup and tea caddy, no other plates, top-down view, soft studio lighting, commercial photography, sharp focus, isolated on pure white background",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_illustration_006",
-      "text": "Single Korean palace gate illustration, one building only, front view, minimalist flat vector art, clean sharp lines, commercial graphic asset, high resolution, isolated on pure white background",
+      "text": "One plate only, single dish of sliced cabbage kimchi, flat vector illustration, clean minimalist line art, 45-degree angle, soft studio lighting, sharp focus, isolated on pure white background",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_korean_illustration_007",
-      "text": "Single bowl of Korean japchae glass noodles, one dish only, flat vector illustration, minimalist clean line art, commercial design asset, sharp focus, high res, isolated on pure white background",
+      "text": "Single Korean lantern only, one item, flat vector illustration, minimalist clean line art, top-down view, soft studio lighting, commercial design, sharp focus, isolated on pure white background",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_008",
-      "text": "Single minimalist botanical green leaf, one leaf only, top-down view, flat vector illustration, clean lines, commercial design asset, sharp focus, high res, isolated on pure white background",
+      "text": "Single polka dot pattern tile, minimalist flat design, soft monochrome palette, top-down view, soft studio lighting, commercial design asset, sharp focus, isolated on pure white background",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_009",
-      "text": "Single glowing pastel bokeh light circle element, one orb only, no pattern, soft lighting, commercial photography asset, sharp focus, high resolution, isolated on pure white background",
+      "text": "Single bokeh light overlay, soft blurred glowing circles, muted earthy tones, top-down view, soft studio lighting, commercial stock asset, sharp focus, isolated on pure white background",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_fantasy_animal_010",
-      "text": "Single tiny fairy sitting on one mushroom, one character only, 45-degree angle, soft studio lighting, commercial digital concept art, sharp focus, high res, isolated on pure white background",
+      "text": "One baby fox only, single cute fox sitting in autumn leaves, centered portrait, 45-degree angle, soft studio lighting, commercial photography, sharp focus, isolated on pure white background",
       "tag": "fantasy",
       "source": "template",
       "platform_form": "jpg_or_png"
