@@ -2,70 +2,70 @@
   "prompts": [
     {
       "prompt_id": "auto_korean_food_001",
-      "text": "Single plate of crispy golden kimchi pancake, scallions, one dish only, top-down, soft studio lighting, sharp focus, isolated on pure white background, commercial food photography.",
+      "text": "Single bowl only, top-down view of spicy red beef soup with fernbrake and bean sprouts, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background, no other plates",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_002",
-      "text": "Single plate of crispy Korean fried chicken in sweet soy glaze, one dish only, 45-degree angle, soft studio lighting, sharp focus, isolated on pure white background, commercial food photography.",
+      "text": "One plate only, chewy rice cakes in spicy gochujang sauce with fish cake, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background, single dish",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_003",
-      "text": "Single earthenware pot of red kimchi stew with tofu and pork, one bowl only, 45-degree angle, soft studio lighting, sharp focus, isolated on pure white background, commercial food photography.",
+      "text": "One bowl only, spicy red beef soup with fernbrake and bean sprouts, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background, no other dishes",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_004",
-      "text": "Single Korean hanji paper gift box with silk ribbon, one item only, 45-degree angle, soft studio lighting, sharp focus, isolated on pure white background, commercial stock photography.",
+      "text": "Single item only, one traditional Korean brass rice bowl with fitted lid, 45-degree angle, soft studio lighting, commercial photography, sharp focus, high resolution, isolated on pure white background",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_005",
-      "text": "Single Korean wooden tea tray holding one ceramic teacup, one set only, 45-degree angle, soft studio lighting, sharp focus, isolated on pure white background, commercial stock photography.",
+      "text": "Single item only, one vibrant silk Korean hanbok dress, 45-degree angle view, soft studio lighting, commercial photography, sharp focus, high resolution, isolated on pure white background, no other items",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_illustration_006",
-      "text": "Minimalist flat vector illustration of a single plate of kimchi, one dish only, top-down view, clean lines, soft studio lighting, isolated on pure white background, commercial design asset.",
+      "text": "Single item only, one Korean street food cart with tteokbokki, 45-degree angle, soft studio lighting, minimalist flat vector illustration, commercial asset, sharp focus, isolated on pure white background",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_korean_illustration_007",
-      "text": "Minimalist flat vector art of a single Korean hanbok dress on a hanger, one item only, centered, soft studio lighting, sharp focus, isolated on pure white background, commercial design asset.",
+      "text": "Single item only, one Korean hanbok dress on a hanger, 45-degree angle, soft studio lighting, minimalist flat vector illustration, commercial design, sharp focus, isolated on pure white background",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_008",
-      "text": "Single delicate floral branch line art illustration, one stem only, centered, soft studio lighting, sharp focus, isolated on pure white background, commercial stock asset.",
+      "text": "Single item only, one decorative border frame element, top-down view, muted earthy tones, soft studio lighting, commercial photography, sharp focus, high resolution, isolated on pure white background",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_009",
-      "text": "Single minimalist geometric wireframe emblem, clean lines, one object only, centered, soft studio lighting, monochrome, sharp focus, isolated on pure white background, commercial design asset.",
+      "text": "Single sheet only, one vibrant paper texture with delicate fiber detail, top-down view, soft studio lighting, commercial photography, sharp focus, high resolution, isolated on pure white background",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_fantasy_animal_010",
-      "text": "Single cute fantasy baby fox sitting in autumn leaves, one animal only, centered portrait, soft blue studio lighting, sharp focus, high resolution, isolated on pure white background.",
+      "text": "Single animal only, one cute baby fox in autumn leaves, 45-degree angle, soft studio lighting, commercial photography, sharp focus, high resolution, isolated on pure white background, no other animals",
       "tag": "fantasy",
       "source": "template",
       "platform_form": "jpg_or_png"
