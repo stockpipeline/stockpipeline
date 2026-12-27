@@ -2,17 +2,17 @@
   "pages": {
     "adobe": {
       "status": "changed",
-      "content_hash": "1d3d98dd6ea70cc3751031da506106409fb20f456129d9af0fceadcf6af62b13",
+      "content_hash": "f160a4e49c88e2297726807961275119f42ef1c539579567b3ea6aeca2acedab",
       "url": "https://helpx.adobe.com/stock/contributor/help/generative-ai-content.html",
-      "checked_at": "2026-12-21T07:04:28.849607+09:00",
-      "last_changed_at": "2026-12-21T07:04:28.849607+09:00"
+      "checked_at": "2026-12-28T07:45:19.538711+09:00",
+      "last_changed_at": "2026-12-28T07:45:19.538711+09:00"
     },
     "freepik": {
       "status": "changed",
-      "content_hash": "42364875fc4a3ae16f0bce81bac45e7c9510442bedd7a0fe1ab2f5b8cd5a665c",
+      "content_hash": "1e5ecd2033e7aa325e9fa4e4ab4b8924e9d601056ae2785f4d111b79b5732065",
       "url": "https://support.freepik.com/s/article/AI-generated-content-policy",
-      "checked_at": "2026-12-21T07:04:28.849607+09:00",
-      "last_changed_at": "2026-12-21T07:04:28.849607+09:00"
+      "checked_at": "2026-12-28T07:45:19.538711+09:00",
+      "last_changed_at": "2026-12-28T07:45:19.538711+09:00"
     }
   }
 }
