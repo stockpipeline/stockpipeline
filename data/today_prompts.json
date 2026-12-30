@@ -2,70 +2,70 @@
   "prompts": [
     {
       "prompt_id": "auto_korean_food_001",
-      "text": "One bowl only, spicy beef soup with shredded beef, fernbrake, bean sprouts, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background.",
+      "text": "Single plate only, sliced Korean gimbap with egg, carrots, spinach, 45-degree angle, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_002",
-      "text": "One pot only, bubbling red kimchi stew with tofu and pork, 45-degree angle, soft studio lighting, sharp focus, commercial food photography, no other dishes, isolated on pure white background.",
+      "text": "One bowl only, Korean soft tofu sundubu-jjigae with raw egg and seafood in red broth, top-down view, soft studio lighting, sharp focus, commercial photography, isolated on pure white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_003",
-      "text": "Single white plate only, thin sliced marinated beef with sesame, green onions, 45-degree angle, soft studio lighting, commercial food photo, no other plates, isolated on pure white background.",
+      "text": "One bowl only, Korean ox bone broth soup with sliced tender beef and noodles, 45-degree angle, soft studio lighting, sharp focus, commercial food photography, isolated on pure white background",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_004",
-      "text": "One celadon ceramic bowl only, traditional crackle glaze pattern, top-down view, soft studio lighting, commercial photography, sharp focus, no other items, isolated on pure white background.",
+      "text": "One item only, single Korean traditional red silk lantern with hanging tassel, 45-degree angle, soft studio lighting, sharp focus, commercial stock photography, isolated on pure white background",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_005",
-      "text": "Single wooden tea tray set with one ceramic teacup, tea caddy, 45-degree angle, soft studio lighting, commercial stock photography, sharp focus, one set only, isolated on pure white background.",
+      "text": "Single item only, traditional Korean carved wooden Hahoetal mask, 45-degree angle, soft studio lighting, sharp focus, high resolution, commercial stock photo, isolated on pure white background",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_illustration_006",
-      "text": "Single Korean hanbok dress on wooden hanger, one item only, flat vector illustration, minimalist clean line art, soft studio lighting, commercial design, isolated on pure white background.",
+      "text": "Flat vector illustration, single Korean celadon ceramic vase only, minimalist clean lines, 45-degree angle, soft studio lighting, commercial design asset, isolated on pure white background",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_korean_illustration_007",
-      "text": "Single Korean street food cart with tteokbokki, one subject only, top-down view, flat vector illustration, minimalist clean lines, modern commercial design, isolated on pure white background.",
+      "text": "Flat vector illustration, one bowl only, Korean japchae glass noodles with vegetables, minimalist clean line art, 45-degree angle, commercial design asset, isolated on pure white background",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_008",
-      "text": "Single flat sheet of handmade paper texture, subtle fiber details, top-down view, soft studio lighting, commercial stock asset, sharp focus, high resolution, isolated on pure white background.",
+      "text": "Single minimalist geometric graphic pattern, soft pastel color palette, clean lines, top-down view, soft studio lighting, sharp focus, commercial stock asset, isolated on pure white background",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_009",
-      "text": "Single satin ribbon bow, one decoration element only, 45-degree angle, soft studio lighting, sharp focus, high resolution, commercial stock photography, isolated on pure white background.",
+      "text": "Single minimalist monochrome stripe pattern texture, clean parallel lines, top-down view, soft even studio lighting, sharp focus, commercial stock asset, isolated on pure white background",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_fantasy_animal_010",
-      "text": "Single anthropomorphic fox character wearing a business suit, one subject only, 45-degree angle, soft studio lighting, commercial 3D digital art, sharp focus, isolated on pure white background.",
+      "text": "Single tiny winged fairy sitting on one red mushroom only, 45-degree angle, soft studio lighting, sharp focus, vivid colors, commercial 3D digital art, isolated on pure white background",
       "tag": "fantasy",
       "source": "template",
       "platform_form": "jpg_or_png"
