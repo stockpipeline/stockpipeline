@@ -2,70 +2,70 @@
   "prompts": [
     {
       "prompt_id": "auto_korean_food_001",
-      "text": "One bowl only, single dish of bibimbap, vegetables, fried egg, gochujang, 45-degree angle, soft studio lighting, sharp focus, commercial food photography, isolated on pure white background",
+      "text": "Single plate of sliced kimbap showing colorful fillings, one dish only, no other plates, 45-degree angle, soft studio lighting, sharp focus, commercial food photography, isolated white background.",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_002",
-      "text": "One bowl only, single dish of Korean soft tofu stew with seafood and egg in spicy red broth, 45-degree angle, soft studio lighting, sharp focus, commercial photo, isolated on pure white background",
+      "text": "Single plate of crispy Korean fried chicken with sweet soy glaze, one dish only, top-down view, soft studio lighting, commercial food photography, sharp focus, isolated on pure white background.",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_food_003",
-      "text": "One bowl only, cold buckwheat noodles in dark chilled broth with cucumber and boiled egg, 45-degree angle, soft studio lighting, sharp focus, commercial food photo, isolated on pure white background",
+      "text": "Single earthenware pot of soybean stew with tofu, zucchini, mushrooms, one pot only, 45-degree angle, soft studio lighting, commercial food photography, isolated on pure white background.",
       "tag": "food",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_004",
-      "text": "One brass bowl only, single Korean traditional brass rice bowl with lid, top-down view, soft studio lighting, sharp focus, high resolution commercial photo, isolated on pure white background",
+      "text": "Single traditional Korean celadon ceramic bowl with crackle glaze, one bowl only, top-down view, soft studio lighting, sharp focus, commercial stock photography, isolated on pure white background.",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_culture_005",
-      "text": "Single item only, one traditional Korean red lantern with decorative tassel, 45-degree angle, soft studio lighting, sharp focus, commercial stock photography, isolated on pure white background",
+      "text": "Single traditional Korean brass bowl with fitted lid, one item only, no other dishes, top-down view, soft studio lighting, sharp focus, commercial photography, isolated on pure white background.",
       "tag": "other",
       "source": "template",
       "platform_form": "jpg"
     },
     {
       "prompt_id": "auto_korean_illustration_006",
-      "text": "One vase only, single subject, elegant Korean celadon ceramic vase, centered 45-degree angle, clean flat vector illustration, minimalist, soft studio lighting, isolated on pure white background",
+      "text": "Single bowl of tteokbokki spicy rice cakes, one dish only, flat vector illustration, clean lines, soft studio lighting, commercial design asset, sharp focus, isolated on pure white background.",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_korean_illustration_007",
-      "text": "One bowl only, single dish of Korean tteokbokki spicy rice cakes, top-down view, clean minimalist flat vector illustration, soft studio lighting, sharp lines, isolated on pure white background",
+      "text": "Single Korean traditional tea cup with green tea, one item only, 45-degree angle, flat vector illustration, clean lines, minimalist design, sharp focus, isolated on pure white background.",
       "tag": "illustration",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_008",
-      "text": "Single continuous texture, minimalist soft pastel watercolor wash, top-down flat lay, soft studio lighting, sharp focus, high resolution commercial stock design, isolated on pure white background",
+      "text": "Single minimalist watercolor texture splash in soft pastel tones, one element only, top-down view, soft studio lighting, high resolution, sharp focus, isolated on pure white background.",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_light_stock_009",
-      "text": "Single smooth gradient texture, clean monochrome tone transition, top-down view, soft studio lighting, high resolution, sharp focus, commercial design asset, isolated on pure white background",
+      "text": "Single vibrant minimalist botanical leaf illustration, one leaf only, top-down view, flat design, clean lines, commercial design asset, sharp focus, isolated on pure white background.",
       "tag": "abstract",
       "source": "template",
       "platform_form": "jpg_or_png"
     },
     {
       "prompt_id": "auto_fantasy_animal_010",
-      "text": "Single subject only, one wise old owl wearing tiny round glasses, centered portrait, 45-degree angle, soft studio lighting, sharp focus, commercial character art, isolated on pure white background",
+      "text": "Single cute baby dragon sleeping on gold coins, one character only, 45-degree angle, soft studio lighting, 3D concept art, sharp focus, commercial quality, isolated on pure white background.",
       "tag": "fantasy",
       "source": "template",
       "platform_form": "jpg_or_png"
